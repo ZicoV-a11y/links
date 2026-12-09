@@ -49,19 +49,6 @@ main.songOpen nav{grid-template-rows:0fr;opacity:0;pointer-events:none}
 <a class="lg" href="https://soulillradio.com/" rel="noopener"><img src="logo.png" alt="SOUL ILL RADIO"></a>
 <h1>SOUL ILL RADIO</h1>
 <p class="f">TORONTO. ILL SOUNDS. WORLDWIDE.</p>
-<div class="ft" id="ft">
-<button class="fh" id="fh" type="button" aria-expanded="false" aria-controls="fl"><img src="b-p-e-anaiis/cover.jpg" alt=""><span class="tx"><small>FEATURED</small><b>B.P.E</b><span>anaiis &amp; Grupo Cosmo</span></span><span class="ch" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 14 14"><path d="M2 5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
-<div class="fl" id="fl"><div>
-<h2>LISTEN</h2>
-<a class="r" href="https://open.spotify.com/track/2BCmRegi0wtISmlGwbNzvy" rel="noopener"><span style="--c:#1db954">Spotify</span><em>Play</em></a>
-<a class="r" href="https://music.apple.com/us/album/b-p-e/1889324486?i=1889324488" rel="noopener"><span style="--c:#fa2d48">Apple Music</span><em>Play</em></a>
-<a class="r" href="https://tidal.com/track/378507670" rel="noopener"><span style="--c:#efe2c2">Tidal</span><em>Play</em></a>
-<a class="r" href="https://music.amazon.com/albums/B0GVHQD1T2?trackAsin=B0GVHV4WS4" rel="noopener"><span style="--c:#25d1da">Amazon Music</span><em>Play</em></a>
-<h2>BUY</h2>
-<a class="r" href="https://music.apple.com/us/album/b-p-e/1889324486?i=1889324488&amp;app=itunes" rel="noopener"><span style="--c:#fa2d48">Apple (iTunes)</span><em>Buy</em></a>
-<a class="r" href="https://anaiis.bandcamp.com/track/b-p-e" rel="noopener"><span style="--c:#629aa9">Bandcamp</span><em>Buy</em></a>
-</div></div>
-</div>
 <nav id="nav"><div>
 <a class="b" href="https://youtu.be/XFT8LKAuzJw" rel="noopener"><span style="--c:#ff4e45">Latest DJ set</span><em>YouTube</em></a>
 <a class="b" href="https://soulillradio.com/" rel="noopener"><span style="--c:#efe2c2">Official website</span><em>soulillradio.com</em></a>
@@ -69,20 +56,4 @@ main.songOpen nav{grid-template-rows:0fr;opacity:0;pointer-events:none}
 <a class="b" href="https://soundcloud.com/soulillradio" rel="noopener"><span style="--c:#ff7700">DJ mixes</span><em>SoundCloud</em></a>
 </div></nav>
 </main>
-<script>
-const ft = document.getElementById("ft"), fh = document.getElementById("fh"), main = document.getElementById("main");
-// the header stays exactly where it is: lock its spot (as centred when closed) before the box grows downward
-function pin(){
-  if (ft.classList.contains("open")) return;
-  main.style.paddingTop = ""; main.style.justifyContent = "";
-  const top = main.querySelector(".lg").getBoundingClientRect().top + scrollY;
-  main.style.paddingTop = top + "px"; main.style.justifyContent = "flex-start";
-}
-addEventListener("load", pin); addEventListener("resize", pin); pin();
-fh.addEventListener("click", () => {
-  const open = !ft.classList.contains("open");
-  ft.classList.toggle("open", open); main.classList.toggle("songOpen", open);
-  fh.setAttribute("aria-expanded", open);
-});
-</script>
 </body></html>
