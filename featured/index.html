@@ -3,7 +3,7 @@
 <title>Featured artists · SOUL ILL RADIO</title>
 <meta property="og:title" content="Featured artists · SOUL ILL RADIO"><meta property="og:type" content="website">
 <meta property="og:url" content="https://links.soulillradio.com/featured/"><meta property="og:image" content="https://links.soulillradio.com/logo.png">
-<meta name="theme-color" content="#14100e"><link rel="icon" href="../logo.png">
+<meta name="theme-color" content="#0f0f0f"><link rel="icon" href="../logo.png">
 <style>
 html,body{margin:0;min-height:100%;background:#14100e}
 body{color:#efe2c2;font-family:-apple-system,system-ui,sans-serif;display:flex;justify-content:center}
@@ -22,13 +22,28 @@ h1{text-align:center;margin:10px 0 0;font-size:21px;line-height:1.2;font-weight:
 .s .t small{display:block;font-size:12px;color:#cbbd9c;margin-top:3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .s em{font-style:normal;font-size:11.5px;font-weight:600;letter-spacing:.1em;color:#efe2c2;border:1px solid rgba(229,184,74,.9);border-radius:99px;padding:6px 12px;flex:none}
 .back{display:block;text-align:center;margin:18px 0 0;font-size:11px;letter-spacing:.18em;color:#cbbd9c}
+
+/* Dec 13 2026: same globe banner header as the front page */
+body{overflow-x:clip}
+main{--s:clamp(212px,36dvh,300px);--e:clamp(30px,6.5dvh,58px);padding:calc(var(--e) + env(safe-area-inset-top)) 20px calc(36px + env(safe-area-inset-bottom))}
+.bn{--s:clamp(212px,36dvh,300px);position:relative;z-index:0;display:block;height:calc(var(--s)*.54);margin:0 -20px}
+.bn::before{content:"";position:absolute;z-index:-1;top:-100vh;bottom:calc(var(--s)*-.43);left:calc(50% - 50vw);right:calc(50% - 50vw);pointer-events:none;background:linear-gradient(#0f0f0f,#0f0f0f 18%,rgba(15,15,15,.75) 45%,rgba(15,15,15,.35) 72%,rgba(15,15,15,0)) 50% calc(100vh - var(--s)*.034)/100% calc(var(--s)*.36) no-repeat,url("../globe-banner.jpg") 50% calc(100vh - var(--s)*.034)/auto var(--s) no-repeat #0f0f0f;-webkit-mask-image:linear-gradient(to bottom,#000 0,#000 calc(100% - var(--s)*.42),rgba(0,0,0,.72) calc(100% - var(--s)*.3),rgba(0,0,0,.4) calc(100% - var(--s)*.18),rgba(0,0,0,.14) calc(100% - var(--s)*.07),transparent 100%);mask-image:linear-gradient(to bottom,#000 0,#000 calc(100% - var(--s)*.42),rgba(0,0,0,.72) calc(100% - var(--s)*.3),rgba(0,0,0,.4) calc(100% - var(--s)*.18),rgba(0,0,0,.14) calc(100% - var(--s)*.07),transparent 100%)}
+.bn img{position:absolute;left:50%;top:0;transform:translateX(-50%);height:calc(var(--s)*.336);width:auto;filter:drop-shadow(0 4px 14px rgba(0,0,0,.7))}
+.bn{--s:inherit}
+.hd,#list,.back{position:relative;z-index:1}
+h1 svg{flex:none}
+main{--s:clamp(180px,27dvh,236px);--e:clamp(24px,4.5dvh,40px)}
+.hd{margin-top:calc(var(--e) + var(--s)*.02)}
+h1{margin:0;font-size:19px}
+.f{display:flex;align-items:center;justify-content:center;gap:8px}.f svg{width:14px;height:14px}
 </style></head><body>
 <div class="bg"></div><div class="sh"></div>
 <main>
-<a class="top" href="../" title="SOUL ILL RADIO"><img src="../logo.png" alt="SOUL ILL RADIO"></a>
-<div class="st"><svg viewBox="0 0 24 24"><rect width="24" height="24" rx="6" fill="#e5b84a"/><path d="M12 5.2l2.05 4.3 4.7.6-3.45 3.25.88 4.65L12 15.75 7.82 18l.88-4.65L5.25 10.1l4.7-.6z" fill="#14100e"/></svg></div>
+<a class="bn" href="../" title="Back to SOUL ILL RADIO"><img src="../wordmark.svg" alt="SOUL ILL RADIO"></a>
+<div class="hd">
 <h1>FEATURED ARTISTS</h1>
-<p class="f">HAND-PICKED BY SOUL ILL RADIO</p>
+<p class="f"><svg viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="6" fill="#e5b84a"/><path d="M12 5.2l2.05 4.3 4.7.6-3.45 3.25.88 4.65L12 15.75 7.82 18l.88-4.65L5.25 10.1l4.7-.6z" fill="#14100e"/></svg>HAND-PICKED BY SOUL ILL RADIO</p>
+</div>
 <div id="list"></div>
 <a class="back" href="../">‹ BACK TO SOUL ILL RADIO</a>
 </main>
