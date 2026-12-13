@@ -36,6 +36,10 @@ main{--s:clamp(180px,27dvh,236px);--e:clamp(24px,4.5dvh,40px)}
 .hd{margin-top:calc(var(--e) + var(--s)*.02)}
 h1{margin:0;font-size:19px}
 .f{display:flex;align-items:center;justify-content:center;gap:8px}.f svg{width:14px;height:14px}
+
+/* Dec 13 2026: on wide screens the crowd photo shows only in a phone-shaped middle strip, edges faded */
+@media (min-width:600px){.bg{inset:0 auto;left:50%;width:clamp(420px,calc(100dvh*9/19.5),100vw);transform:translateX(-50%);filter:none;background-size:cover;-webkit-mask-image:linear-gradient(90deg,transparent,#000 70px,#000 calc(100% - 70px),transparent);mask-image:linear-gradient(90deg,transparent,#000 70px,#000 calc(100% - 70px),transparent)}
+.bg::after{content:"";position:absolute;inset:0;backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px)}}
 </style></head><body>
 <div class="bg"></div><div class="sh"></div>
 <main>
