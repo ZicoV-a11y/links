@@ -53,7 +53,7 @@ const esc = s => String(s || "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "
 fetch("../songs.json?v=" + Date.now(), { cache: "no-store" }).then(r => r.json()).then(list => {
   document.getElementById("list").innerHTML = list.filter(s => s && /^[a-z0-9-]+$/.test(s.slug)).map(s =>
     '<a class="s" href="../' + s.slug + '/"><img src="../' + s.slug + '/cover.jpg" alt="" loading="lazy"><span class="t"><b>' + esc(s.title) +
-    '</b><small>' + esc([s.artist, s.year].filter(Boolean).join(" · ")) + '</small></span><em>VIEW</em></a>').join("");
+    '</b><small>' + esc(s.artist) + '</small></span><em>VIEW</em></a>').join("");
 }).catch(() => {});
 </script>
 </body></html>
