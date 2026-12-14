@@ -9,7 +9,7 @@ html,body{margin:0;min-height:100%;background:#14100e}
 body{color:#efe2c2;font-family:-apple-system,system-ui,sans-serif;display:flex;justify-content:center}
 .bg{position:fixed;inset:-20px;background:#14100e url("../tune-in-bg.jpg") 75% 0%/cover no-repeat;filter:blur(4px);z-index:0}
 .sh{position:fixed;inset:0;background:rgba(20,18,22,.62);z-index:0}
-main{position:relative;z-index:1;width:100%;max-width:400px;box-sizing:border-box;min-height:100vh;min-height:100dvh;padding:40px 20px;display:flex;flex-direction:column}
+main{position:relative;z-index:1;width:100%;max-width:400px;box-sizing:border-box;min-height:100vh;min-height:100svh;padding:40px 20px;display:flex;flex-direction:column}
 a{color:inherit;text-decoration:none}
 .top{display:block;width:64px;height:64px;margin:0 auto;border-radius:50%;border:2px solid #efe2c2;overflow:hidden;background:#14100e;flex:none}.top img{width:100%;height:100%;display:block}
 .st{display:flex;justify-content:center;margin:18px 0 0}.st svg{width:30px;height:30px}
@@ -25,20 +25,20 @@ h1{text-align:center;margin:10px 0 0;font-size:21px;line-height:1.2;font-weight:
 
 /* Dec 13 2026: same globe banner header as the front page */
 body{overflow-x:clip}
-main{--s:clamp(212px,36dvh,300px);--e:clamp(30px,6.5dvh,58px);padding:calc(var(--e) + env(safe-area-inset-top)) 20px calc(36px + env(safe-area-inset-bottom))}
-.bn{--s:clamp(212px,36dvh,300px);position:relative;z-index:0;display:block;height:calc(var(--s)*.54);margin:0 -20px}
+main{--s:clamp(212px,36svh,300px);--e:clamp(30px,6.5svh,58px);padding:calc(var(--e) + env(safe-area-inset-top)) 20px calc(36px + env(safe-area-inset-bottom))}
+.bn{--s:clamp(212px,36svh,300px);position:relative;z-index:0;display:block;height:calc(var(--s)*.54);margin:0 -20px}
 .bn::before{content:"";position:absolute;z-index:-1;top:-100vh;bottom:calc(var(--s)*-.43);left:calc(50% - 50vw);right:calc(50% - 50vw);pointer-events:none;background:linear-gradient(#0f0f0f,#0f0f0f 18%,rgba(15,15,15,.75) 45%,rgba(15,15,15,.35) 72%,rgba(15,15,15,0)) 50% calc(100vh - var(--s)*.034)/100% calc(var(--s)*.36) no-repeat,url("../globe-banner.jpg") 50% calc(100vh - var(--s)*.034)/auto var(--s) no-repeat #0f0f0f;-webkit-mask-image:linear-gradient(to bottom,#000 0,#000 calc(100% - var(--s)*.42),rgba(0,0,0,.72) calc(100% - var(--s)*.3),rgba(0,0,0,.4) calc(100% - var(--s)*.18),rgba(0,0,0,.14) calc(100% - var(--s)*.07),transparent 100%);mask-image:linear-gradient(to bottom,#000 0,#000 calc(100% - var(--s)*.42),rgba(0,0,0,.72) calc(100% - var(--s)*.3),rgba(0,0,0,.4) calc(100% - var(--s)*.18),rgba(0,0,0,.14) calc(100% - var(--s)*.07),transparent 100%)}
 .bn img{position:absolute;left:50%;top:0;transform:translateX(-50%);height:calc(var(--s)*.336);width:auto;filter:drop-shadow(0 4px 14px rgba(0,0,0,.7))}
 .bn{--s:inherit}
 .hd,#list,.back{position:relative;z-index:1}
 h1 svg{flex:none}
-main{--s:clamp(180px,27dvh,236px);--e:clamp(24px,4.5dvh,40px)}
+main{--s:clamp(180px,27svh,236px);--e:clamp(24px,4.5svh,40px)}
 .hd{margin-top:calc(var(--e) + var(--s)*.02)}
 h1{margin:0;font-size:19px}
 .f{display:flex;align-items:center;justify-content:center;gap:8px}.f svg{width:14px;height:14px}
 
 /* Dec 13 2026: on wide screens the crowd photo shows only in a phone-shaped middle strip, edges faded */
-@media (min-width:600px){.bg{inset:0 auto;left:50%;width:clamp(420px,calc(100dvh*9/19.5),100vw);transform:translateX(-50%);filter:none;background-size:cover;-webkit-mask-image:linear-gradient(90deg,transparent,#000 70px,#000 calc(100% - 70px),transparent);mask-image:linear-gradient(90deg,transparent,#000 70px,#000 calc(100% - 70px),transparent)}
+@media (min-width:600px){.bg{inset:0 auto;left:50%;width:clamp(420px,calc(100svh*9/19.5),100vw);transform:translateX(-50%);filter:none;background-size:cover;-webkit-mask-image:linear-gradient(90deg,transparent,#000 70px,#000 calc(100% - 70px),transparent);mask-image:linear-gradient(90deg,transparent,#000 70px,#000 calc(100% - 70px),transparent)}
 .bg::after{content:"";position:absolute;inset:0;backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px)}}
 
 /* Dec 13 2026: tracklist style to match the front page: no boxes, square corners, spaced capitals, round-dot lines */
@@ -52,6 +52,8 @@ h1{font:700 17px ui-monospace,'SF Mono',Menlo,monospace;letter-spacing:.16em;pad
 .s .t b::after{content:"";flex:1 0 24px;height:3px;background:radial-gradient(circle,rgba(239,226,194,.45) 1.2px,transparent 1.6px) 0 50%/8px 3px repeat-x}
 .s .t small{margin-top:5px}
 .s em{border:0;padding:0;color:#e5b84a;align-self:flex-start;margin-top:8px}
+/* Dec 13 2026: clean on phones - no rubber-band bounce, and sizes use the steady screen height (svh) so nothing jumps when Safari's address bar shrinks */
+html,body{overscroll-behavior:none}
 </style></head><body>
 <div class="bg"></div><div class="sh"></div>
 <main>
