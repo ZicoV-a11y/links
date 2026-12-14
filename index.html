@@ -88,6 +88,15 @@ main{--ic:clamp(54px,8.2dvh,70px)}
 /* rows: tracklist with spaced capitals and round-dot leaders */
 .hero,.b{border-radius:0}.hero em,.b em,.hero .tag{border-radius:0}.hero svg rect,.b svg rect{rx:0}.b{background:none;-webkit-backdrop-filter:none;backdrop-filter:none;border:0;border-radius:0;padding-left:4px;padding-right:4px}.b em{border:0;background:none;padding:0;color:rgb(var(--r))}.b .t{display:flex;align-items:baseline;gap:8px}.b .t::after{content:'';flex:1;border-bottom:2px dotted rgba(239,226,194,.3);transform:translateY(-4px)}.b .t b{font:700 13.5px ui-monospace,'SF Mono',Menlo,monospace;letter-spacing:.12em;text-transform:uppercase}.b{border:1px solid transparent}.b .t::after{border:0;height:3px;transform:translateY(-5px);background:radial-gradient(circle,rgba(239,226,194,.45) 1.2px,transparent 1.6px) 0 50%/8px 3px repeat-x}.hero .t b{font:700 14.5px ui-monospace,'SF Mono',Menlo,monospace;letter-spacing:.12em;text-transform:uppercase}
 @media (max-width:360px){.hero .t b{font-size:12.5px;letter-spacing:.08em}}
+/* Dec 13 2026: more room - taller rows, bigger gaps, names under the logo buttons; the bottom filler shrinks by the same amount so the logo stays put */
+main{--xp:clamp(0px,1dvh,9px);--xg:clamp(0px,2dvh,18px);--xx:calc(clamp(6px,1.4dvh,12px) + 14px);--ic:clamp(54px,8.2dvh,70px)}
+.b{padding-top:calc(clamp(4px,1.15dvh,11px) + var(--xp));padding-bottom:calc(clamp(4px,1.15dvh,11px) + var(--xp))}
+.hero,.b{margin-bottom:calc(var(--g) + var(--xg))}.b:last-child{margin-bottom:0}
+.ics{margin-top:calc(var(--g)*2.2 + var(--xg))}
+.fill{flex-basis:max(0px,calc(4*(34px + 2*clamp(4px,1.15dvh,11px) + clamp(6px,1.3dvh,12px)) - var(--ic) - 2.2*clamp(6px,1.3dvh,12px) - 4*var(--xp) - 3*var(--xg) - var(--xx)))}
+@media (max-height:640px){.fill{flex-basis:max(0px,calc(4*(28px + 2*clamp(4px,1.15dvh,11px) + clamp(6px,1.3dvh,12px)) - var(--ic) - 2.2*clamp(6px,1.3dvh,12px) - 4*var(--xp) - 3*var(--xg) - var(--xx)))}}
+.ics{margin-bottom:calc(clamp(6px,1.4dvh,12px) + 14px)}.ic{position:relative}.ic::after{position:absolute;top:100%;left:50%;transform:translateX(-50%);margin-top:clamp(6px,1.4dvh,12px);font:600 10px/14px ui-monospace,'SF Mono',Menlo,monospace;letter-spacing:.12em;color:#cbbd9c;white-space:nowrap}
+.ic:nth-child(1)::after{content:"WEBSITE"}.ic:nth-child(2)::after{content:"INSTAGRAM"}.ic:nth-child(3)::after{content:"TIKTOK"}.ic:nth-child(4)::after{content:"SOUNDCLOUD"}
 </style></head><body>
 <div class="bg"></div><div class="sh"></div>
 <main id="main">
