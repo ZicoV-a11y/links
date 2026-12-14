@@ -40,6 +40,18 @@ h1{margin:0;font-size:19px}
 /* Dec 13 2026: on wide screens the crowd photo shows only in a phone-shaped middle strip, edges faded */
 @media (min-width:600px){.bg{inset:0 auto;left:50%;width:clamp(420px,calc(100dvh*9/19.5),100vw);transform:translateX(-50%);filter:none;background-size:cover;-webkit-mask-image:linear-gradient(90deg,transparent,#000 70px,#000 calc(100% - 70px),transparent);mask-image:linear-gradient(90deg,transparent,#000 70px,#000 calc(100% - 70px),transparent)}
 .bg::after{content:"";position:absolute;inset:0;backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px)}}
+
+/* Dec 13 2026: tracklist style to match the front page: no boxes, square corners, spaced capitals, round-dot lines */
+h1{font:700 17px ui-monospace,'SF Mono',Menlo,monospace;letter-spacing:.16em;padding-left:.16em}
+.f svg rect{rx:0}
+.s{background:none;-webkit-backdrop-filter:none;backdrop-filter:none;border:1px solid transparent;border-radius:0;padding-left:2px;padding-right:2px}
+.s:hover{border-color:transparent}.s:hover em{text-decoration:underline;text-underline-offset:4px}
+.s img{border-radius:0;border:1px solid rgba(239,226,194,.6)}
+.s .t b{display:flex;align-items:center;gap:8px;font:700 13px ui-monospace,'SF Mono',Menlo,monospace;letter-spacing:.12em;text-transform:uppercase}
+.s .t b span{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.s .t b::after{content:"";flex:1 0 24px;height:3px;background:radial-gradient(circle,rgba(239,226,194,.45) 1.2px,transparent 1.6px) 0 50%/8px 3px repeat-x}
+.s .t small{margin-top:5px}
+.s em{border:0;padding:0;color:#e5b84a;align-self:flex-start;margin-top:8px}
 </style></head><body>
 <div class="bg"></div><div class="sh"></div>
 <main>
@@ -56,8 +68,8 @@ h1{margin:0;font-size:19px}
 const esc = s => String(s || "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
 fetch("../songs.json?v=" + Date.now(), { cache: "no-store" }).then(r => r.json()).then(list => {
   document.getElementById("list").innerHTML = list.filter(s => s && /^[a-z0-9-]+$/.test(s.slug)).map(s =>
-    '<a class="s" href="../' + s.slug + '/"><img src="../' + s.slug + '/cover.jpg" alt="" loading="lazy"><span class="t"><b>' + esc(s.title) +
-    '</b><small>' + esc(s.artist) + '</small></span><em>VIEW</em></a>').join("");
+    '<a class="s" href="../' + s.slug + '/"><img src="../' + s.slug + '/cover.jpg" alt="" loading="lazy"><span class="t"><b><span>' + esc(s.artist) +
+    '</span></b><small>' + esc(s.title) + '</small></span><em>VIEW</em></a>').join("");
 }).catch(() => {});
 </script>
 </body></html>
