@@ -11,7 +11,7 @@ html,body{margin:0;min-height:100%;background:#14100e}
 body{color:#efe2c2;font-family:-apple-system,system-ui,sans-serif;display:flex;justify-content:center}
 .bg{position:fixed;inset:-20px;background:#14100e url("tune-in-bg.jpg") 75% 0%/cover no-repeat;filter:blur(4px);z-index:0}
 .sh{position:fixed;inset:0;background:rgba(20,18,22,.62);z-index:0}
-main{position:relative;z-index:1;width:100%;max-width:400px;box-sizing:border-box;min-height:100vh;min-height:100dvh;padding:40px 20px;display:flex;flex-direction:column;justify-content:center}
+main{position:relative;z-index:1;width:100%;max-width:400px;box-sizing:border-box;min-height:100vh;min-height:100svh;padding:40px 20px;display:flex;flex-direction:column;justify-content:center}
 .lg{display:block;width:96px;height:96px;margin:0 auto;border-radius:50%;border:2px solid #efe2c2;overflow:hidden;background:#14100e;flex:none}
 .lg img{width:100%;height:100%;display:block}
 h1{text-align:center;margin:18px 0 0;font-size:21px;line-height:1.2;font-weight:600;letter-spacing:.08em;padding-left:.08em}
@@ -46,12 +46,12 @@ main.songOpen nav{grid-template-rows:0fr;opacity:0;pointer-events:none}
 .fh:hover~*,.r:hover,
 .hero{position:relative;display:flex;align-items:center;gap:14px;border-radius:18px;padding:22px 16px 18px;margin-bottom:14px;background:linear-gradient(135deg,rgba(var(--r),.35),rgba(var(--r),.1));-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border:1.5px solid rgba(var(--r),.8);box-shadow:0 0 20px rgba(var(--r),.35)}.hero svg{width:46px;height:46px;flex:none}.hero .t{flex:1}.hero .t b{display:block;font-size:18px}.hero .t small{display:block;font-size:12px;color:#cbbd9c;margin-top:3px}.hero em{font-style:normal;font-size:12px;font-weight:700;letter-spacing:.08em;background:rgb(var(--r));color:#fff;border-radius:99px;padding:9px 13px}.hero .tag{position:absolute;top:-9px;left:16px;display:flex;align-items:center;gap:6px;font-size:10px;font-weight:700;letter-spacing:.18em;background:#14100e;border:1px solid rgba(var(--r),.8);border-radius:99px;padding:3px 10px;color:#ff6a5c}.hero .tag i{width:6px;height:6px;border-radius:50%;background:#ff6a5c;animation:bl 1.6s infinite}@keyframes bl{50%{opacity:.3}}nav>div{overflow:visible}
 /* Fit any screen height (Instagram/TikTok in-app browsers are short): one gap between all buttons, the same space above and below, everything centred */
-main{--g:clamp(6px,1.3dvh,12px);--e:clamp(12px,4dvh,44px);padding:calc(var(--e) + env(safe-area-inset-top)) 20px calc(var(--e) + env(safe-area-inset-bottom));justify-content:center}
-.lg{width:clamp(54px,11dvh,96px);height:clamp(54px,11dvh,96px)}
-h1{margin-top:clamp(10px,1.9dvh,18px)}
-.f{margin-bottom:clamp(20px,3.6dvh,32px)}
-.hero{margin-bottom:var(--g);padding:clamp(13px,2.5dvh,22px) 16px clamp(10px,2dvh,18px)}
-.b{margin-bottom:var(--g);padding:clamp(4px,1.15dvh,11px) 14px}
+main{--g:clamp(6px,1.3svh,12px);--e:clamp(12px,4svh,44px);padding:calc(var(--e) + env(safe-area-inset-top)) 20px calc(var(--e) + env(safe-area-inset-bottom));justify-content:center}
+.lg{width:clamp(54px,11svh,96px);height:clamp(54px,11svh,96px)}
+h1{margin-top:clamp(10px,1.9svh,18px)}
+.f{margin-bottom:clamp(20px,3.6svh,32px)}
+.hero{margin-bottom:var(--g);padding:clamp(13px,2.5svh,22px) 16px clamp(10px,2svh,18px)}
+.b{margin-bottom:var(--g);padding:clamp(4px,1.15svh,11px) 14px}
 .b:last-child{margin-bottom:0}
 @media (max-height:640px){.b svg{width:26px;height:26px}.b em{padding:4px 11px}.hero svg{width:38px;height:38px}.hero{padding-top:12px;padding-bottom:9px}.hero em{padding:7px 12px}h1{font-size:19px}}
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
@@ -59,13 +59,13 @@ body{overflow-x:clip}
 /* Banner: the brand globe (from the YouTube banner) runs up to the top of the screen; only its bottom fades. The space above the logo, between the tagline and the first card, and under the last button is always the same (three equal spacers). */
 main{justify-content:flex-start;padding:env(safe-area-inset-top) 20px env(safe-area-inset-bottom)}
 main::before,main::after,.sp{content:"";display:block;flex:1 1 0;min-height:14px}
-.bn{--s:clamp(212px,36dvh,300px);position:relative;z-index:0;display:block;height:calc(var(--s)*.54);margin:0 -20px}
+.bn{--s:clamp(212px,36svh,300px);position:relative;z-index:0;display:block;height:calc(var(--s)*.54);margin:0 -20px}
 .bn::before{content:"";position:absolute;z-index:-1;top:-100vh;bottom:calc(var(--s)*-.43);left:calc(50% - 50vw);right:calc(50% - 50vw);pointer-events:none;background:linear-gradient(#0f0f0f,#0f0f0f 18%,rgba(15,15,15,.75) 45%,rgba(15,15,15,.35) 72%,rgba(15,15,15,0)) 50% calc(100vh - var(--s)*.034)/100% calc(var(--s)*.36) no-repeat,url("globe-banner.jpg") 50% calc(100vh - var(--s)*.034)/auto var(--s) no-repeat #0f0f0f;-webkit-mask-image:linear-gradient(to bottom,#000 0,#000 calc(100% - var(--s)*.42),rgba(0,0,0,.72) calc(100% - var(--s)*.3),rgba(0,0,0,.4) calc(100% - var(--s)*.18),rgba(0,0,0,.14) calc(100% - var(--s)*.07),transparent 100%);mask-image:linear-gradient(to bottom,#000 0,#000 calc(100% - var(--s)*.42),rgba(0,0,0,.72) calc(100% - var(--s)*.3),rgba(0,0,0,.4) calc(100% - var(--s)*.18),rgba(0,0,0,.14) calc(100% - var(--s)*.07),transparent 100%)}
 .bn img{position:absolute;left:50%;top:0;transform:translateX(-50%);height:calc(var(--s)*.336);width:auto;filter:drop-shadow(0 4px 14px rgba(0,0,0,.7))}
 nav{position:relative;z-index:1;padding-top:9px}
 
 /* Dec 13 2026: on wide screens the crowd photo shows only in a phone-shaped middle strip, edges faded */
-@media (min-width:600px){.bg{inset:0 auto;left:50%;width:clamp(420px,calc(100dvh*9/19.5),100vw);transform:translateX(-50%);filter:none;background-size:cover;-webkit-mask-image:linear-gradient(90deg,transparent,#000 70px,#000 calc(100% - 70px),transparent);mask-image:linear-gradient(90deg,transparent,#000 70px,#000 calc(100% - 70px),transparent)}
+@media (min-width:600px){.bg{inset:0 auto;left:50%;width:clamp(420px,calc(100svh*9/19.5),100vw);transform:translateX(-50%);filter:none;background-size:cover;-webkit-mask-image:linear-gradient(90deg,transparent,#000 70px,#000 calc(100% - 70px),transparent);mask-image:linear-gradient(90deg,transparent,#000 70px,#000 calc(100% - 70px),transparent)}
 .bg::after{content:"";position:absolute;inset:0;backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px)}}
 
 /* Dec 13 2026: fewer rows: website, Instagram, TikTok and SoundCloud are logo-only buttons */
@@ -75,9 +75,9 @@ nav{position:relative;z-index:1;padding-top:9px}
 .b:last-child{margin-bottom:0}
 /* Start the logo and buttons exactly where the old 7-row page started: the space the 4 removed rows took
    (minus the logo row) is kept as a filler at the bottom, so the top two gaps stay the same as before. */
-.fill{flex:0 1 calc(4*(34px + 2*clamp(4px,1.15dvh,11px) + clamp(6px,1.3dvh,12px)) - var(--ic) - 2.2*clamp(6px,1.3dvh,12px));min-height:0}
-@media (max-height:640px){.fill{flex-basis:calc(4*(28px + 2*clamp(4px,1.15dvh,11px) + clamp(6px,1.3dvh,12px)) - var(--ic) - 2.2*clamp(6px,1.3dvh,12px))}}
-main{--ic:clamp(54px,8.2dvh,70px)}
+.fill{flex:0 1 calc(4*(34px + 2*clamp(4px,1.15svh,11px) + clamp(6px,1.3svh,12px)) - var(--ic) - 2.2*clamp(6px,1.3svh,12px));min-height:0}
+@media (max-height:640px){.fill{flex-basis:calc(4*(28px + 2*clamp(4px,1.15svh,11px) + clamp(6px,1.3svh,12px)) - var(--ic) - 2.2*clamp(6px,1.3svh,12px))}}
+main{--ic:clamp(54px,8.2svh,70px)}
 /* look L3 */
 .ic{background:none;box-shadow:none;overflow:visible;display:flex;align-items:center;justify-content:center;opacity:.85}
 .ic svg>rect[width="24"]{display:none}
@@ -89,14 +89,16 @@ main{--ic:clamp(54px,8.2dvh,70px)}
 .hero,.b{border-radius:0}.hero em,.b em,.hero .tag{border-radius:0}.hero svg rect,.b svg rect{rx:0}.b{background:none;-webkit-backdrop-filter:none;backdrop-filter:none;border:0;border-radius:0;padding-left:4px;padding-right:4px}.b em{border:0;background:none;padding:0;color:rgb(var(--r))}.b .t{display:flex;align-items:baseline;gap:8px}.b .t::after{content:'';flex:1;border-bottom:2px dotted rgba(239,226,194,.3);transform:translateY(-4px)}.b .t b{font:700 13.5px ui-monospace,'SF Mono',Menlo,monospace;letter-spacing:.12em;text-transform:uppercase}.b{border:1px solid transparent}.b .t::after{border:0;height:3px;transform:translateY(-5px);background:radial-gradient(circle,rgba(239,226,194,.45) 1.2px,transparent 1.6px) 0 50%/8px 3px repeat-x}.hero .t b{font:700 14.5px ui-monospace,'SF Mono',Menlo,monospace;letter-spacing:.12em;text-transform:uppercase}
 @media (max-width:360px){.hero .t b{font-size:12.5px;letter-spacing:.08em}}
 /* Dec 13 2026: more room - taller rows, bigger gaps, names under the logo buttons; the bottom filler shrinks by the same amount so the logo stays put */
-main{--xp:clamp(0px,1dvh,9px);--xg:clamp(0px,2dvh,18px);--xx:calc(clamp(6px,1.4dvh,12px) + 14px);--ic:clamp(54px,8.2dvh,70px)}
-.b{padding-top:calc(clamp(4px,1.15dvh,11px) + var(--xp));padding-bottom:calc(clamp(4px,1.15dvh,11px) + var(--xp))}
+main{--xp:clamp(0px,1svh,9px);--xg:clamp(0px,2svh,18px);--xx:calc(clamp(6px,1.4svh,12px) + 14px);--ic:clamp(54px,8.2svh,70px)}
+.b{padding-top:calc(clamp(4px,1.15svh,11px) + var(--xp));padding-bottom:calc(clamp(4px,1.15svh,11px) + var(--xp))}
 .hero,.b{margin-bottom:calc(var(--g) + var(--xg))}.b:last-child{margin-bottom:0}
 .ics{margin-top:calc(var(--g)*2.2 + var(--xg))}
-.fill{flex-basis:max(0px,calc(4*(34px + 2*clamp(4px,1.15dvh,11px) + clamp(6px,1.3dvh,12px)) - var(--ic) - 2.2*clamp(6px,1.3dvh,12px) - 4*var(--xp) - 3*var(--xg) - var(--xx)))}
-@media (max-height:640px){.fill{flex-basis:max(0px,calc(4*(28px + 2*clamp(4px,1.15dvh,11px) + clamp(6px,1.3dvh,12px)) - var(--ic) - 2.2*clamp(6px,1.3dvh,12px) - 4*var(--xp) - 3*var(--xg) - var(--xx)))}}
-.ics{margin-bottom:calc(clamp(6px,1.4dvh,12px) + 14px)}.ic{position:relative}.ic::after{position:absolute;top:100%;left:50%;transform:translateX(-50%);margin-top:clamp(6px,1.4dvh,12px);font:600 10px/14px ui-monospace,'SF Mono',Menlo,monospace;letter-spacing:.12em;color:#cbbd9c;white-space:nowrap}
+.fill{flex-basis:max(0px,calc(4*(34px + 2*clamp(4px,1.15svh,11px) + clamp(6px,1.3svh,12px)) - var(--ic) - 2.2*clamp(6px,1.3svh,12px) - 4*var(--xp) - 3*var(--xg) - var(--xx)))}
+@media (max-height:640px){.fill{flex-basis:max(0px,calc(4*(28px + 2*clamp(4px,1.15svh,11px) + clamp(6px,1.3svh,12px)) - var(--ic) - 2.2*clamp(6px,1.3svh,12px) - 4*var(--xp) - 3*var(--xg) - var(--xx)))}}
+.ics{margin-bottom:calc(clamp(6px,1.4svh,12px) + 14px)}.ic{position:relative}.ic::after{position:absolute;top:100%;left:50%;transform:translateX(-50%);margin-top:clamp(6px,1.4svh,12px);font:600 10px/14px ui-monospace,'SF Mono',Menlo,monospace;letter-spacing:.12em;color:#cbbd9c;white-space:nowrap}
 .ic:nth-child(1)::after{content:"WEBSITE"}.ic:nth-child(2)::after{content:"INSTAGRAM"}.ic:nth-child(3)::after{content:"TIKTOK"}.ic:nth-child(4)::after{content:"SOUNDCLOUD"}
+/* Dec 13 2026: clean on phones - no rubber-band bounce, and sizes use the steady screen height (svh) so nothing jumps when Safari's address bar shrinks */
+html,body{overscroll-behavior:none}
 </style></head><body>
 <div class="bg"></div><div class="sh"></div>
 <main id="main">
